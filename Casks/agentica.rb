@@ -17,10 +17,10 @@ cask "agentica" do
 
   app "Agentica.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/Agentica.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Agentica.app"],
+        must_succeed: false
   end
 
   uninstall quit: "io.github.shibing624.agentica"
