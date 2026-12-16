@@ -1,9 +1,9 @@
 cask "agentica" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.5"
-  sha256 arm:   "20e6ce8612b0cf918dae1ca900b05044d1f51e23b9cd22b7f7f0e09988fda7b5",
-         intel: "fd23506d45da46f817cac35eb71dbdda5a952b51bb272792a7c307a9bf00e9c2"
+  version "1.6.6"
+  sha256 arm:   "ccf20b1a3b390a10a5ec6699ea3e447e8e0adc29a6f34ec0ef5c5a3e2598d3e2",
+         intel: "740390b5dab64d8084a8346e60402a232c9d92ec2dcd39dd08bf4c43d0454f68"
 
   url "https://github.com/shibing624/agentica/releases/download/v#{version}/agentica-desktop-darwin-#{arch}.dmg"
   name "Agentica"
